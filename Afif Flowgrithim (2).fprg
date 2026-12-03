@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Afif Flowgrithim"/>
+        <attribute name="authors" value="7777777"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 09:49:57 AM"/>
+        <attribute name="created" value="Nzc3Nzc3NztDMi1DLTRDRTgzMDExR1M7MjAyNi0xMS0yNzsxMTozMDoxNyBBTTsyNTE3"/>
+        <attribute name="edited" value="Nzc3Nzc3NztDMi1DLTRDRTgzMDExR1M7MjAyNi0xMi0wMTswOTo0OTo1NyBBTTs0OzI2NDI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="userName" type="String" array="False" size=""/>
+            <declare name="birthYear" type="Integer" array="False" size=""/>
+            <declare name="currentAge" type="Integer" array="False" size=""/>
+            <output expression="&quot;What's your name?&quot;" newline="True"/>
+            <input variable="userName"/>
+            <output expression="&quot;Hi &quot; &amp; userName &amp; &quot;&quot;" newline="True"/>
+            <output expression="&quot;What year were you born?&quot;" newline="True"/>
+            <input variable="birthYear"/>
+            <assign variable="currentAge" expression="2026-birthYear"/>
+            <output expression="&quot;You are &quot; &amp; currentAge &amp; &quot;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

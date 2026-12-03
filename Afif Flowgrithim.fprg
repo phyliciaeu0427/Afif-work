@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Afif Flowgrithim"/>
+        <attribute name="authors" value="7777777"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 09:14:57 AM"/>
+        <attribute name="created" value="Nzc3Nzc3NztDMi1DLTRDRTgzMDExR1M7MjAyNi0xMS0yNzsxMTozMDoxNyBBTTsyNTE3"/>
+        <attribute name="edited" value="Nzc3Nzc3NztDMi1DLTRDRTgzMDExR1M7MjAyNi0xMi0wMTswOToxNDo1NyBBTTszOzI2MzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Do you wanna play? (Y/N)&quot;" newline="True"/>
+            <declare name="Ans" type="String" array="False" size=""/>
+            <input variable="Ans"/>
+            <if expression="Ans = &quot;Y&quot; || Ans = &quot;y&quot; || Ans = &quot;yes&quot; || Ans = &quot;YES&quot; || Ans = &quot;Yes&quot;">
+                <then>
+                    <output expression="&quot;48 has 10 factors, I am thinking of one of them&quot;" newline="True"/>
+                    <output expression="&quot;Guess which one i'm thinking of&quot;" newline="True"/>
+                    <declare name="factor" type="Integer" array="False" size=""/>
+                    <input variable="factor"/>
+                    <while expression="factor != 16">
+                        <output expression="&quot;You guessed &quot;&amp;factor&amp;&quot;, that is wrong&quot;" newline="True"/>
+                        <output expression="&quot;Try again&quot;" newline="True"/>
+                        <input variable="factor"/>
+                    </while>
+                    <output expression="&quot;&quot;&amp;factor&amp;&quot; is correct, congratulations!!!!!!!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;maybe next time, have a great day&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
